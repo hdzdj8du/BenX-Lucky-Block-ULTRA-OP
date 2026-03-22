@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "lootplusplus:items/subscribe_button_ultimate"
+  }
+}

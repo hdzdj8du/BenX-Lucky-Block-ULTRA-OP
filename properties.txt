@@ -1,0 +1,12 @@
+/ BenX Lucky Block Addon - ULTRA OP EDITION
+/ The ULTIMATE BenX themed Lucky Block!
+
+/ Block Properties
+blockName=BenX OP Block
+blockId=benx_op_block
+
+/ Crafting Recipe - requires expensive items
+recipe=ede,dgd,ede,e,emerald,d,diamond,g,nether_star
+
+/ Creative Tab - show all items
+showAllItems=true

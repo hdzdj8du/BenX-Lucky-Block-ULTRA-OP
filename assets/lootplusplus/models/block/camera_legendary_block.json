@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "lootplusplus:blocks/camera_legendary_block"
+  }
+}

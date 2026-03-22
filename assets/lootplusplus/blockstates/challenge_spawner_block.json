@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "lootplusplus:challenge_spawner_block"
+    }
+  }
+}

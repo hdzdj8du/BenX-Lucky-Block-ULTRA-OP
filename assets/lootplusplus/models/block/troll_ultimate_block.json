@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "lootplusplus:blocks/troll_ultimate_block"
+  }
+}
